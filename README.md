@@ -1,5 +1,8 @@
 # Motion Graphics V3 — skill grátis para o Claude Code
 
+Feita por [Matheus Celtic](https://matheusceltic.com), criador da Criadores IA. Guia completo em português: [matheusceltic.com/guias/motion-graphics-com-claude/](https://matheusceltic.com/guias/motion-graphics-com-claude/) · [YouTube](https://www.youtube.com/@celticmatheus1)
+
+
 Motion graphics feito por código, do roteiro ao MP4, no seu próprio computador. Você dá um assunto (uma história, uma
 empresa, uma invenção, uma ideia) e o Claude monta o vídeo: narração, cada palavra caindo na tela no tempo da fala,
 fotos reais recortadas, páginas de verdade com marca-texto, câmera que se mexe o tempo todo, transições e efeitos
