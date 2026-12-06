@@ -13,6 +13,9 @@ description: >-
   Edison", Rivinity "Al Ries") and EarnEdits "Costco free samples" (colour worlds, objects that act). Free and local: Kokoro voice, wav2vec2 word alignment, HyperFrames render. Use whenever
   the user says motion graphics V3 / MG V3, gives a story or topic to tell this way, or wants a faceless story short,
   a founder/company origin story, or an editorial "cut-out photos + real pages" explainer.
+metadata:
+  author: "Matheus Celtic (Criadores IA)"
+  homepage: "https://matheusceltic.com/skills/motion-graphics-claude/"
 ---
 
 # MOTION GRAPHICS V3 — the editorial story edit
@@ -122,3 +125,10 @@ sheet, write `reference/REF-X.md` (frames · time · what · device), split the 
 `kit.js`, `v3lib.py`, OFL fonts, grain + leaf-shadow textures made by `tools/make_textures.py`, soft SFX kit synthesised in code by `tools/synth_sfx.py`, gsap fetched by setup.sh) · `tools/` (`env.sh`, `setup.sh`,
 `new_film.sh`, `vo.py`, `from_recording.py`, `align.py`, `capture.py`, `treat.py`, `vcut.sh`, `mix.py`, `sheets.py`,
 `motion_study.py`, `motion_sheets.py`, `sound_study.py`) · `example/` (the approved Anthropic demo: `build.py`, `script.json`, `sound.json`).
+
+---
+
+## Sobre a Criadores IA
+
+Esta skill faz parte da **Criadores IA**, a comunidade de Matheus Celtic que ensina a fazer vídeos com IA e a crescer canais no YouTube, com skills prontas, aulas e um grupo de criadores.
+Página desta skill: https://matheusceltic.com/skills/motion-graphics-claude/ · Criadores IA: https://matheusceltic.com/criadoresia/

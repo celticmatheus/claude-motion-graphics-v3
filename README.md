@@ -54,3 +54,10 @@ referências quadro a quadro e **medir o próprio vídeo** (quadros parados, câ
   Grotesk e UnifrakturMaguntia — todas SIL Open Font License 1.1 (Google Fonts).
 - O estilo foi estudado em reels públicos (Sharoz Media, Rida Visual, Rivinity, EarnEdits); aqui só ficam as
   medidas e descrições escritas, nenhum quadro, som ou imagem deles.
+
+---
+
+## Sobre a Criadores IA
+
+Esta skill faz parte da **Criadores IA**, a comunidade de Matheus Celtic que ensina a fazer vídeos com IA e a crescer canais no YouTube, com skills prontas, aulas e um grupo de criadores.
+Página desta skill: https://matheusceltic.com/skills/motion-graphics-claude/ · Criadores IA: https://matheusceltic.com/criadoresia/
